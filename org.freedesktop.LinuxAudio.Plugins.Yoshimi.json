@@ -108,8 +108,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/Yoshimi/yoshimi/archive/refs/tags/2.3.6.5.tar.gz",
-                    "sha256": "7c87f23642ce35703cbbf31e8b4a781b6cd00efff8b565eaccfdd082e8c6ac47",
+                    "url": "https://github.com/Yoshimi/yoshimi/archive/refs/tags/2.3.6.6.tar.gz",
+                    "sha256": "88750e9c58277945294f8610d99e43af85a493752f5e9b1e2c900200e0e99f7b",
                     "x-checker-data-disabled": {
                         "type": "anitya",
                         "project-id": 5290,
